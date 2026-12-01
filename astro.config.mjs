@@ -14,7 +14,10 @@ export default defineConfig({
   integrations: [
     starlight({
       title: 'Biblioteca de Alejandría',
-      customCss: ['katex/dist/katex.min.css'],
+      customCss: [
+        'katex/dist/katex.min.css',
+        './src/styles/custom.css',
+      ],
       defaultLocale: 'root',
       locales: {
         root: {

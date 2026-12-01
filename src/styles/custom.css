@@ -1,0 +1,39 @@
+/* Forzar paleta Papel Pergamino + Verde Salvia en toda la web */
+:root,
+:root[data-theme='light'],
+:root[data-theme='dark'] {
+  color-scheme: light;
+
+  /* Fondos cálidos tipo papel de libro */
+  --sl-color-bg: #F7F4EB;
+  --sl-color-bg-nav: #EFECE1;
+  --sl-color-bg-sidebar: #EFECE1;
+  --sl-color-bg-inline-code: #E6E2D3;
+
+  /* Textos y bordes en gris tinta suave (evita contraste duro) */
+  --sl-color-white: #1E2220;
+  --sl-color-gray-1: #232629;
+  --sl-color-gray-2: #3A3F42;
+  --sl-color-gray-3: #5A6065;
+  --sl-color-gray-4: #8C9296;
+  --sl-color-gray-5: #D5D0C3;
+  --sl-color-gray-6: #E8E4D8;
+  --sl-color-black: #F7F4EB;
+
+  /* Color principal: Verde Salvia / Bosque Natural */
+  --sl-hue-accent: 153;
+  --sl-color-accent-low: #DCECE4;
+  --sl-color-accent: #2D6A4F;
+  --sl-color-accent-high: #1B4332;
+}
+
+/* Ocultar el botón selector de tema (sol/luna) de la barra superior */
+starlight-theme-select {
+  display: none !important;
+}
+
+/* Suavizar las tarjetas y bloques en la portada */
+.card {
+  background-color: #FBF9F4 !important;
+  border-color: #DCD6C6 !important;
+}
