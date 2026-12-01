@@ -20,15 +20,27 @@ $$
 
 El determinante de una Matriz tiene varias caracteristicas axiomáticas o de calculo, las cuales define que puedes hacer en un calculo de determinante, es decir que afecta toda la determinante al realizarlo, existen 3 axiomas fundamentales:
 
-- Posee Multinealidad, que al multiplicar una fila o columna por un valor real $c$ entonces toda la det se multiplica por esa variable numerica $c$ o si sumas a una fila/columna por otra, o algun valor numerico entonces se volvera la suma de dos det diferentes
+- Posee Multinealidad, que al multiplicar una fila o columna por un valor real $c$ entonces toda la det se multiplica por esa variable numerica $c$ o si sumas a una fila/columna por otra, o algun valor numerico entonces se volvera la suma de dos det diferentes.
 
-Valor $c$ por det
-
-$$
-det A \rightarrow det A*c
-$$
+Valor $c$ por det y + $c$
 
 $$
-det A + c  \rightarrow  det A + det C
+det A \rightarrow det (A)*c
 $$
 
+$$
+det (A) + c  \rightarrow  det A + det C
+$$
+
+- El otro axioma es el de Alternacia  o Antisimetria que explica que la funcion es sencible a cualquier cambio que se haga en sus filas, si 2 columnas son iguales entonces su det se vuelve automaticamente =0 o en otro caso si dos filas cambian de lugar, se volvera su det negativa
+
+- Por ultimo esta la Normalización (Calibración de escala), este axioma da como la base de cualquier matriz a la matriz identidad, de determinante det $I$=1 y de la misma matriz puede nacer cualquier otra matriz con la alteracion correcta del calculo de esa matriz, es decir en numeros:
+
+Para la Matriz cuadratica
+$$
+\det\begin{pmatrix} 2 & 0 \\ 0 & 3 \end{pmatrix} 
+$$
+Le aplicamos el axioma de Multinealidad y vemos que se puede volver la Matriz Identidad
+$$
+\det\begin{pmatrix} 2 & 0 \\ 0 & 3 \end{pmatrix} \rightarrow $= 2 \cdot 3 \cdot \det\begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}$
+$$
