@@ -16,7 +16,16 @@ $$
 A \mapsto \det(A) = \vert{}A\vert{}
 $$
 
-Otra caracteristica que el determinante de una Matriz es su representacion 
+### Caracteristicas
 
+El determinante de una Matriz tiene varias caracteristicas axiomáticas o de calculo, las cuales define que puedes hacer en un calculo de determinante, es decir que afecta toda la determinante al realizarlo, existen 3 axiomas fundamentales:
+
+- Posee Multinealidad, que al multiplicar una fila o columna por un valor real $c$ entonces toda la det se multiplica por esa variable numerica $c$ o si sumas a una fila/columna por otra, o algun valor numerico entonces se volvera la suma de dos det diferentes
+
+Valor $c$ por det
+
+$$
+det A -> det A*$c$
+$$
 
 
