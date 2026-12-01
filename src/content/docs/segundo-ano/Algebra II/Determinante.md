@@ -25,7 +25,10 @@ El determinante de una Matriz tiene varias caracteristicas axiomáticas o de cal
 Valor $c$ por det
 
 $$
-det A -> det A*c
+det A \rightarrow det A*c
 $$
 
+$$
+det A + c \rigtharrow det A + det C
+$$
 
