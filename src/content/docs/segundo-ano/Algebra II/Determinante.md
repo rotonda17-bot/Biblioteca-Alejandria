@@ -29,6 +29,6 @@ det A \rightarrow det A*c
 $$
 
 $$
-det A + c \rigtharrow det A + det C
+det A + c  \rigtharrow  det A + det C
 $$
 
