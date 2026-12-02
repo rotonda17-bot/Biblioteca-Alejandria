@@ -36,11 +36,14 @@ $$
 
 - Por ultimo esta la Normalización (Calibración de escala), este axioma da como la base de cualquier matriz a la matriz identidad, de determinante det $I$=1 y de la misma matriz puede nacer cualquier otra matriz con la alteracion correcta del calculo de esa matriz, es decir en numeros:
 
-Para la Matriz cuadratica
+Para la Matriz cuadrática:
+
 $$
-\det\begin{pmatrix} 2 & 0 \\ 0 & 3 \end{pmatrix} 
+\det \begin{pmatrix} 2 & 0 \\ 0 & 3 \end{pmatrix}
 $$
-Le aplicamos el axioma de Multinealidad y vemos que se puede volver la Matriz Identidad
+
+Le aplicamos el axioma de Multilinealidad y vemos que se puede volver la Matriz Identidad:
+
 $$
-\det\begin{pmatrix} 2 & 0 \\ 0 & 3 \end{pmatrix} \rightarrow $= 2 \cdot 3 \cdot \det\begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}$
+\det \begin{pmatrix} 2 & 0 \\ 0 & 3 \end{pmatrix} \rightarrow 2 \cdot 3 \cdot \det \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}
 $$
