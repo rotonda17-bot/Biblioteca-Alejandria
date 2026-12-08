@@ -47,3 +47,6 @@ Le aplicamos el axioma de Multilinealidad y vemos que se puede volver la Matriz 
 $$
 \det \begin{pmatrix} 2 & 0 \\ 0 & 3 \end{pmatrix} \rightarrow 2 \cdot 3 \cdot \det \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}
 $$
+
+## Propiedades
+
